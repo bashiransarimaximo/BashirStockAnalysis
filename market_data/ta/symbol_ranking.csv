@@ -1,89 +1,89 @@
 Rank,Symbol,Portfolio,Trend_score,Final_score,Final_score_category,Old_Final_score,Old_Final_score_category,RS_agreement,RSI_14,RSI_state,EMA_score,Below_EMA_200,ST_state,Momentum_band,ROC_composite,Volatility_band,Vol_trend,Stage,Final_description
-1,BSE,N,100.0,75.9,B,78.46,B,,65.1454,Neutral,100.0,,Uptrend,,,,Falling,"2 - Advancing (early, conf 84, 27d)","2 - Advancing, trend 100 with bullish confirmed, momentum and volume confirm; early in the stage"
-2,ATHERENERG,Y,100.0,75.9,B,77.01,B,,73.3938,Overbought,100.0,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 249d)","2 - Advancing, trend 100 with bullish confirmed, momentum and volume confirm; late in the stage, reduce size"
-3,SONACOMS,N,100.0,75.9,B,74.16,B,,69.4063,Neutral,100.0,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 206d)","2 - Advancing, trend 100 with bullish confirmed, momentum and volume confirm; late in the stage, reduce size"
-4,ETERNAL,N,100.0,75.9,B,77.53,B,,73.6983,Overbought,100.0,,Uptrend,,,,Falling,"2 - Advancing (mid, conf 84, 89d)","2 - Advancing, trend 100 with bullish confirmed, momentum and volume confirm"
-5,DATAPATTNS,Y,99.74,75.78,B,75.38,B,,63.4715,Neutral,99.44,,Uptrend,,,,Rising,"2 - Advancing (early, conf 84, 14d)","2 - Advancing, trend 100 with bullish confirmed, momentum and volume confirm; early in the stage"
-6,SANSERA,N,99.3,75.59,B,68.4,B,,55.0246,Neutral,98.5,,Uptrend,,,,Rising,"2 - Advancing (late, conf 84, 311d)","2 - Advancing, trend 99 with bullish confirmed, momentum and volume confirm; late in the stage, reduce size"
-7,AETHER,Y,99.14,75.51,B,77.84,B,,65.2793,Neutral,100.0,,Uptrend,,,,Rising,"2 - Advancing (late, conf 84, 254d)","2 - Advancing, trend 99 with bullish confirmed, momentum and volume confirm; late in the stage, reduce size"
-8,CPPLUS,N,97.12,74.6,B,74.39,B,,59.0982,Neutral,97.37,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 187d)","2 - Advancing, trend 97 with bullish confirmed, momentum and volume confirm; late in the stage, reduce size"
-9,KALYANKJIL,Y,96.25,74.21,B,76.12,B,,65.8734,Neutral,100.0,,Uptrend,,,,Falling,"2 - Advancing (mid, conf 84, 94d)","2 - Advancing, trend 96 with bullish confirmed, momentum and volume confirm"
-10,NYKAA,N,96.06,74.13,B,77.3,B,,61.4257,Neutral,91.56,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 170d)","2 - Advancing, trend 96 with bullish confirmed, momentum and volume confirm; late in the stage, reduce size"
-11,APOLLOHOSP,N,95.48,73.87,B,71.08,B,,71.1193,Overbought,90.32,,Uptrend,,,,Falling,"2 - Advancing (mid, conf 84, 32d)","2 - Advancing, trend 95 with bullish confirmed, momentum and volume confirm"
-12,MCX,N,91.09,71.89,B,72.0,B,,56.5707,Neutral,82.61,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 379d)","2 - Advancing, trend 91 with bullish confirmed, momentum and volume confirm; late in the stage, reduce size"
-13,INDHOTEL,N,89.48,71.17,B,74.37,B,,65.2192,Neutral,85.14,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 79d)","2 - Advancing, trend 89 with bullish confirmed, momentum and volume confirm; late in the stage, reduce size"
-14,RACLGEAR,N,86.68,69.91,B,74.3,B,,54.8362,Neutral,75.21,,Uptrend,,,,Rising,"2 - Advancing (mid, conf 84, 27d)","2 - Advancing, trend 87 long confirmed but participation is thin - reduce size, breakouts without volume fail more often"
-15,KSHINTL,N,86.67,62.0,C,62.0,C,,46.3257,Neutral,100.0,,Uptrend,,,,Rising,"2 - Advancing (late, conf 84, 93d)","2 - Advancing, trend 87 but components disagree - wait for alignment"
-16,KRISHNADEF,N,80.13,62.0,C,80.41,A,,48.5161,Neutral,86.0,,Uptrend,,,,Rising,"2 - Advancing (mid, conf 84, 32d)","2 - Advancing, trend 80 but components disagree - wait for alignment"
-17,BBOX,N,80.13,62.0,C,82.36,A,,58.0617,Neutral,86.0,,Uptrend,,,,Rising,"2 - Advancing (early, conf 84, 23d)","2 - Advancing, trend 80 but components disagree - wait for alignment"
-18,CENTUM,N,86.67,62.0,C,74.12,B,,63.5635,Neutral,100.0,,Uptrend,,,,Rising,"2 - Advancing (late, conf 84, 161d)","2 - Advancing, trend 87 but components disagree - wait for alignment"
-19,KDDL,N,79.06,62.0,C,75.36,B,,63.2706,Neutral,83.71,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 134d)","2 - Advancing, trend 79 but components disagree - wait for alignment"
-20,ROSSTECH,N,77.44,62.0,C,62.0,C,,44.8462,Neutral,86.0,,Uptrend,,,,Rising,"2 - Advancing (late, conf 84, 216d)","2 - Advancing, trend 77 but components disagree - wait for alignment"
-21,PERSISTENT,N,73.43,62.0,C,62.0,C,,62.0817,Neutral,68.37,,Uptrend,,,,Falling,"2 - Advancing (early, conf 74, 55d)","2 - Advancing, trend 73 but ADX shows no trend, this is a range - wait for alignment"
-22,PARAS,N,75.95,62.0,C,79.43,B,,48.8021,Neutral,95.23,,Uptrend,,,,Rising,"2 - Advancing (late, conf 84, 161d)","2 - Advancing, trend 76 but components disagree - wait for alignment"
-23,ASTRAMICRO,N,93.66,62.0,C,62.0,C,,50.2228,Neutral,100.0,,Uptrend,,,,Rising,"2 - Advancing (early, conf 84, 27d)","2 - Advancing, trend 94 but ADX shows no trend, this is a range - wait for alignment"
-24,AIMTRON,Y,81.56,62.0,C,59.6,C,Leads NIFTY500 only,64.1701,Neutral,98.52,No,Uptrend,Strong Bullish,11.6,Very Low,Falling,"2 - Advancing (late, conf 84, 180d)","2 - Advancing, trend 82 but ADX shows no trend, this is a range - wait for alignment"
-25,TRENT,Y,72.45,62.0,C,67.43,B,,53.7336,Neutral,82.3,,Uptrend,,,,Rising,"2 - Advancing (early, conf 84, 79d)","2 - Advancing, trend 72 but components disagree - wait for alignment"
-26,ZOTA,Y,85.6,62.0,C,50.0,C,,54.8535,Neutral,95.89,,Uptrend,,,,Falling,"2 - Advancing (early, conf 84, 4d)","2 - Advancing, trend 86 but ADX shows no trend, this is a range - wait for alignment"
-27,ZENTEC,N,73.01,62.0,C,68.45,B,,43.5373,Neutral,79.38,,Uptrend,,,,Rising,"2 - Advancing (early, conf 84, 14d)","2 - Advancing, trend 73 but components disagree - wait for alignment"
-28,QPOWER,N,83.98,62.0,C,62.0,C,,60.8095,Neutral,99.38,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 166d)","2 - Advancing, trend 84 but components disagree - wait for alignment"
-29,YATHARTH,Y,77.53,62.0,C,70.0,B,,58.3918,Neutral,80.43,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 128d)","2 - Advancing, trend 78 but components disagree - wait for alignment"
-30,LUMAXTECH,N,86.67,62.0,C,70.0,B,,70.0042,Overbought,100.0,,Uptrend,,,,Falling,"2 - Advancing (mid, conf 84, 84d)","2 - Advancing, trend 87 but components disagree - wait for alignment"
-31,KMEW,N,73.33,62.0,C,62.0,C,,42.2397,Oversold,100.0,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 306d)","2 - Advancing, trend 73 but components disagree - wait for alignment"
-32,COFORGE,Y,66.8,60.96,C,62.0,C,,74.6776,Overbought,86.0,,Uptrend,,,,Falling,"2 - Advancing (mid, conf 84, 79d)","2 - Advancing, trend 67 but components disagree - wait for alignment"
-33,YASHHV,Y,67.69,60.36,C,62.0,C,,42.0528,Oversold,64.04,,Uptrend,,,,Rising,"2 - Advancing (late, conf 74, 161d)","2 - Advancing, trend 68 but components disagree - wait for alignment"
-34,AZAD,Y,65.03,60.16,C,60.22,C,,42.4422,Neutral,86.01,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 166d)","2 - Advancing, trend 65 but components disagree - wait for alignment"
-35,SYRMA,N,64.38,59.87,C,62.0,C,,52.6277,Neutral,89.45,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 166d)","2 - Advancing, trend 64 but components disagree - wait for alignment"
-36,SKYGOLD,Y,62.87,58.19,C,52.17,C,,50.2864,Neutral,77.58,,Downtrend,,,,Falling,"2 - Advancing (late, conf 74, 201d)","2 - Advancing, trend 63 but components disagree - wait for alignment"
-37,AEROFLEX,Y,52.36,53.46,C,49.52,D,,45.4638,Neutral,83.63,,Uptrend,,,,Falling,"2 - Advancing (late, conf 74, 192d)","2 - Advancing, but trend score 52 does not confirm long - no directional edge"
-38,APOLLO,Y,51.27,51.97,C,51.25,C,,47.5478,Neutral,52.72,,Downtrend,,,,Falling,"2 - Advancing (late, conf 64, 140d)","2 - Advancing, but trend score 51 does not confirm long - no directional edge"
-39,KRN,Y,59.24,51.76,C,47.54,D,,65.7676,Neutral,25.76,,Uptrend,,,,Falling,"4 - Declining (mid, conf 74, 18d)","4 - Declining, but trend score 59 does not confirm short - no directional edge"
-40,BLUESTARCO,N,76.01,50.0,C,50.0,C,,64.2658,Overbought,60.74,,Uptrend,,,,Falling,"3 - Topping (mid, conf 40, 18d)",3 - Topping but stage confidence only 40 - regime not established
-41,SBCL,N,53.42,50.0,C,68.12,B,,68.7869,Neutral,33.63,,Uptrend,,,,Rising,"2 - Advancing (late, conf 40, 156d)",2 - Advancing but stage confidence only 40 - regime not established
-42,VINCOFE,Y,45.86,50.0,C,50.0,C,,35.2418,Oversold,12.55,,Uptrend,,,,Falling,"3 - Topping (late, conf 40, 37d)",3 - Topping but stage confidence only 40 - regime not established
-43,RRKABEL,N,0.48,50.0,C,50.0,C,,34.9198,Neutral,0.0,,Downtrend,,,,Falling,"3 - Topping (late, conf 20, 37d)",3 - Topping but stage confidence only 20 - regime not established
-44,RATEGAIN,Y,0.04,50.0,C,50.0,C,,26.6141,Oversold,0.09,,Downtrend,,,,Rising,"3 - Topping (late, conf 20, 37d)",3 - Topping but stage confidence only 20 - regime not established
-45,PGEL,N,37.42,50.0,C,59.36,C,,56.0728,Neutral,23.05,,Uptrend,,,,Falling,"2 - Advancing (early, conf 30, 27d)",2 - Advancing but stage confidence only 30 - regime not established
-46,SKIPPER,N,30.46,50.0,C,50.0,C,,35.1267,Oversold,14.67,,Uptrend,,,,Falling,"3 - Topping (late, conf 40, 37d)",3 - Topping but stage confidence only 40 - regime not established
-47,EMMVEE,N,1.23,50.0,C,50.0,C,,23.7102,Oversold,2.63,,Downtrend,,,,Falling,"1 - Basing (mid, conf 20, 14d)",1 - Basing but stage confidence only 20 - regime not established
-48,CARTRADE,N,32.64,50.0,C,41.27,D,,47.9615,Neutral,12.81,,Downtrend,,,,Falling,"3 - Topping (mid, conf 40, 14d)",3 - Topping but stage confidence only 40 - regime not established
-49,AVL,N,1.06,50.0,C,50.0,C,,39.8161,Neutral,2.28,,Downtrend,,,,Falling,"1 - Basing (early, conf 20, 9d)",1 - Basing but stage confidence only 20 - regime not established
-50,MTARTECH,N,97.21,50.0,C,50.0,C,,53.1349,Neutral,98.85,,Uptrend,,,,Rising,"3 - Topping (mid, conf 20, 37d)",3 - Topping but stage confidence only 20 - regime not established
-51,MANORAMA,N,38.24,50.0,C,34.73,E,,29.27,Oversold,25.18,,Downtrend,,,,Falling,"2 - Advancing (mid, conf 40, 128d)",2 - Advancing but stage confidence only 40 - regime not established
-52,SJS,N,69.87,50.0,C,50.0,C,,61.3779,Neutral,92.58,,Uptrend,,,,Falling,"3 - Topping (late, conf 20, 46d)",3 - Topping but stage confidence only 20 - regime not established
-53,NETWEB,N,59.78,50.0,C,50.0,C,,49.8561,Neutral,42.39,,Uptrend,,,,Falling,"3 - Topping (late, conf 80, 37d)",3 - Topping - no new positions in a basing/topping stage
-54,IKS,N,12.54,50.0,C,50.0,C,,35.9919,Oversold,2.66,,Downtrend,,,,Rising,"1 - Basing (early, conf 20, 9d)",1 - Basing but stage confidence only 20 - regime not established
-55,DIXON,N,16.69,50.0,C,52.4,C,,47.4946,Neutral,8.73,,Uptrend,,,,Rising,"3 - Topping (early, conf 20, 9d)",3 - Topping but stage confidence only 20 - regime not established
-56,HFCL,Y,46.54,48.44,D,36.55,D,,45.6229,Neutral,23.75,,Downtrend,,,,Rising,"3 - Topping (mid, conf 60, 18d)",3 - Topping - no new positions in a basing/topping stage
-57,GVT&D,N,44.79,47.66,D,50.0,C,,54.4923,Neutral,38.83,,Uptrend,,,,Falling,"4 - Declining (early, conf 50, 4d)","4 - Declining, but trend score 45 does not confirm short - no directional edge"
-58,THYROCARE,N,43.75,47.19,D,49.5,D,,61.439,Neutral,36.6,,Uptrend,,,,Falling,"3 - Topping (late, conf 80, 46d)",3 - Topping - no new positions in a basing/topping stage
-59,AXISCADES,N,42.4,46.58,D,42.55,D,,36.683,Oversold,34.44,,Downtrend,,,,Rising,"3 - Topping (mid, conf 80, 14d)",3 - Topping - no new positions in a basing/topping stage
-60,TDPOWERSYS,N,42.13,46.46,D,39.11,D,,39.8651,Oversold,33.13,,Downtrend,,,,Falling,"3 - Topping (late, conf 80, 27d)",3 - Topping - no new positions in a basing/topping stage
-61,TAC,Y,55.36,46.42,D,37.14,D,Lags both,50.2264,Neutral,20.92,Yes,Uptrend,Neutral,5.98,High,Rising,"4 - Declining (late, conf 84, 84d)","4 - Declining, but trend score 55 does not confirm short - no directional edge"
-62,SGMART,N,41.26,46.07,D,40.57,D,,45.2369,Neutral,38.99,,Downtrend,,,,Falling,"2 - Advancing (late, conf 50, 165d)","2 - Advancing, but trend score 41 does not confirm long - no directional edge"
-63,GRSE,N,45.69,44.66,D,57.51,C,,47.8465,Neutral,12.19,,Uptrend,,,,Falling,"4 - Declining (mid, conf 84, 50d)","4 - Declining, but trend score 46 does not confirm short - no directional edge"
-64,NUVAMA,N,35.35,43.41,D,53.08,C,,55.1446,Neutral,47.18,,Uptrend,,,,Falling,"2 - Advancing (late, conf 50, 152d)","2 - Advancing, but trend score 35 does not confirm long - no directional edge"
-65,ELECON,N,42.34,43.15,D,48.09,D,,42.3375,Neutral,5.01,,Uptrend,,,,Rising,"4 - Declining (early, conf 84, 14d)","4 - Declining, but trend score 42 does not confirm short - no directional edge"
-66,APARINDS,N,34.13,42.86,D,48.07,D,,56.7879,Neutral,44.57,,Uptrend,,,,Rising,"3 - Topping (mid, conf 80, 27d)",3 - Topping - no new positions in a basing/topping stage
-67,STLTECH,N,34.06,42.83,D,28.58,E,,41.8394,Neutral,48.66,,Downtrend,,,,Falling,"3 - Topping (mid, conf 80, 18d)",3 - Topping - no new positions in a basing/topping stage
-68,AURIONPRO,N,41.16,42.62,D,47.61,D,,40.139,Neutral,2.49,,Downtrend,,,,Rising,"4 - Declining (late, conf 84, 344d)","4 - Declining, but trend score 41 does not confirm short - no directional edge"
-69,BLACKBUCK,N,34.59,40.67,D,38.0,D,,62.602,Overbought,34.65,,Downtrend,,,,Rising,"4 - Declining (mid, conf 74, 27d)","4 - Declining, trend 35 but components disagree - wait for alignment"
-70,TECHNOE,N,31.81,38.41,D,48.99,D,,49.3665,Neutral,11.02,,Uptrend,,,,Rising,"4 - Declining (late, conf 84, 138d)","4 - Declining, trend 32 but components disagree - wait for alignment"
-71,ATLANTAELE,N,23.81,38.0,D,37.15,D,,43.1576,Neutral,22.44,,Downtrend,,,,Falling,"4 - Declining (early, conf 74, 14d)","4 - Declining, trend 24 but components disagree - wait for alignment"
-72,BORORENEW,N,12.45,38.0,D,42.52,D,,35.5385,Neutral,0.0,,Uptrend,,,,Rising,"4 - Declining (mid, conf 84, 27d)","4 - Declining, trend 12 but ADX shows no trend, this is a range - wait for alignment"
-73,CGPOWER,N,30.58,38.0,D,50.0,C,,47.5703,Neutral,5.37,,Downtrend,,,,Falling,"4 - Declining (early, conf 84, 4d)","4 - Declining, trend 31 but components disagree - wait for alignment"
-74,NLCINDIA,N,13.33,38.0,D,38.0,D,,48.1988,Neutral,0.0,,Downtrend,,,,Falling,"4 - Declining (mid, conf 84, 37d)","4 - Declining, trend 13 but components disagree - wait for alignment"
-75,KPIGREEN,Y,26.67,38.0,D,42.18,D,,33.942,Neutral,0.0,,Uptrend,,,,Falling,"4 - Declining (late, conf 84, 138d)","4 - Declining, trend 27 but components disagree - wait for alignment"
-76,MUTHOOTFIN,N,11.71,38.0,D,38.0,D,,42.8558,Neutral,5.9,,Downtrend,,,,Falling,"4 - Declining (late, conf 84, 123d)","4 - Declining, trend 12 but ADX shows no trend, this is a range - wait for alignment"
-77,HBLENGINE,N,17.68,38.0,D,44.0,D,,46.117,Neutral,10.88,,Downtrend,,,,Falling,"4 - Declining (early, conf 84, 9d)","4 - Declining, trend 18 but ADX shows no trend, this is a range - wait for alignment"
-78,JSLL,Y,25.29,38.0,D,37.46,D,,37.0503,Neutral,0.0,,Downtrend,,,,Falling,"4 - Declining (late, conf 84, 178d)","4 - Declining, trend 25 but components disagree - wait for alignment"
-79,KAYNES,Y,11.81,38.0,D,38.0,D,,31.0886,Oversold,10.08,,Downtrend,,,,Rising,"4 - Declining (mid, conf 84, 50d)","4 - Declining, trend 12 but ADX shows no trend, this is a range - wait for alignment"
-80,LLOYDSME,N,27.21,38.0,D,50.0,C,,35.9672,Oversold,8.41,,Downtrend,,,,Rising,"4 - Declining (early, conf 84, 4d)","4 - Declining, trend 27 but components disagree - wait for alignment"
-81,ZAGGLE,N,17.76,38.0,D,49.63,D,,42.4693,Neutral,8.8,,Uptrend,,,,Rising,"4 - Declining (late, conf 84, 244d)","4 - Declining, trend 18 but components disagree - wait for alignment"
-82,POLYCAB,Y,12.61,38.0,D,44.0,D,,42.5457,Neutral,1.62,,Downtrend,,,,Falling,"4 - Declining (early, conf 84, 9d)","4 - Declining, trend 13 but ADX shows no trend, this is a range - wait for alignment"
-83,SHILCTECH,N,26.67,38.0,D,38.03,D,,42.5725,Neutral,0.0,,Downtrend,,,,Falling,"4 - Declining (mid, conf 84, 27d)","4 - Declining, trend 27 but components disagree - wait for alignment"
-84,TARIL,N,14.43,38.0,D,40.4,D,,33.3824,Oversold,2.35,,Downtrend,,,,Falling,"4 - Declining (early, conf 84, 14d)","4 - Declining, trend 14 but components disagree - wait for alignment"
-85,VMM,N,25.32,38.0,D,30.88,E,,46.4635,Neutral,12.85,,Downtrend,,,,Rising,"4 - Declining (late, conf 84, 211d)","4 - Declining, trend 25 but components disagree - wait for alignment"
-86,V2RETAIL,Y,13.33,38.0,D,23.33,E,,30.289,Oversold,0.0,,Downtrend,,,,Falling,"4 - Declining (mid, conf 84, 41d)","4 - Declining, trend 13 but components disagree - wait for alignment"
-87,VMARCIND,N,0.22,30.0,E,28.1,E,Lags both,33.3443,Neutral,0.63,Yes,Downtrend,Bearish,-5.47,Very High,Rising,"4 - Declining (late, conf 84, 103d)","4 - Declining, trend 0 short but momentum diverging - trend tiring, tighten stop"
-88,IMFA,N,0.0,24.1,E,25.0,E,,31.2081,Neutral,0.0,,Downtrend,,,,Falling,"4 - Declining (mid, conf 84, 32d)","4 - Declining, trend 0 with bearish confirmed, momentum and volume confirm"
+1,SONACOMS,N,100.0,75.9,B,76.9,B,,69.4063,Neutral,100.0,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 208d)","2 - Advancing, trend 100 long confirmed but participation is thin - reduce size, breakouts without volume fail more often"
+2,ETERNAL,N,100.0,75.9,B,75.0,B,,73.6983,Overbought,100.0,,Uptrend,,,,Falling,"2 - Advancing (mid, conf 84, 91d)","2 - Advancing, trend 100 with bullish confirmed, momentum and volume confirm"
+3,DATAPATTNS,Y,99.84,75.83,B,77.49,B,,63.4715,Neutral,99.65,,Uptrend,,,,Rising,"2 - Advancing (early, conf 84, 16d)","2 - Advancing, trend 100 long confirmed but participation is thin - reduce size, breakouts without volume fail more often"
+4,AETHER,Y,99.64,75.74,B,83.95,A,,65.2793,Neutral,100.0,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 256d)","2 - Advancing, trend 100 with bullish confirmed, momentum and volume confirm; late in the stage, reduce size"
+5,SANSERA,N,99.24,75.56,B,70.0,B,,55.0246,Neutral,100.0,,Uptrend,,,,Rising,"2 - Advancing (late, conf 84, 313d)","2 - Advancing, trend 99 long confirmed but participation is thin - reduce size, breakouts without volume fail more often"
+6,CPPLUS,N,98.69,75.31,B,72.31,B,,59.0982,Neutral,100.0,,Uptrend,,,,Rising,"2 - Advancing (late, conf 84, 189d)","2 - Advancing, trend 99 with bullish confirmed, momentum and volume confirm; late in the stage, reduce size"
+7,NYKAA,N,98.25,75.11,B,79.35,B,,61.4257,Neutral,96.26,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 172d)","2 - Advancing, trend 98 long confirmed but participation is thin - reduce size, breakouts without volume fail more often"
+8,ATHERENERG,Y,98.11,75.05,B,74.76,B,,73.3938,Overbought,95.95,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 251d)","2 - Advancing, trend 98 with bullish confirmed, momentum and volume confirm; late in the stage, reduce size"
+9,BSE,N,97.8,74.91,B,75.0,B,,65.1454,Neutral,95.29,,Uptrend,,,,Falling,"2 - Advancing (early, conf 84, 29d)","2 - Advancing, trend 98 with bullish confirmed, momentum and volume confirm; early in the stage"
+10,APOLLOHOSP,N,97.01,74.55,B,70.0,B,,71.1193,Overbought,93.6,,Uptrend,,,,Falling,"2 - Advancing (mid, conf 84, 34d)","2 - Advancing, trend 97 long confirmed but participation is thin - reduce size, breakouts without volume fail more often"
+11,ASTRAMICRO,N,94.66,73.5,B,62.0,C,,50.2228,Neutral,100.0,,Uptrend,,,,Rising,"2 - Advancing (early, conf 84, 29d)","2 - Advancing, trend 95 long confirmed but participation is thin - reduce size, breakouts without volume fail more often"
+12,INDHOTEL,N,93.73,73.08,B,75.14,B,,65.2192,Neutral,95.07,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 81d)","2 - Advancing, trend 94 long confirmed but participation is thin - reduce size, breakouts without volume fail more often"
+13,KALYANKJIL,Y,93.28,72.88,B,76.64,B,,65.8734,Neutral,94.01,,Uptrend,,,,Falling,"2 - Advancing (mid, conf 84, 96d)","2 - Advancing, trend 93 long confirmed but participation is thin - reduce size, breakouts without volume fail more often"
+14,MCX,N,87.57,70.31,B,73.26,B,,56.5707,Neutral,79.96,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 381d)","2 - Advancing, trend 88 with bullish confirmed, momentum and volume confirm; late in the stage, reduce size"
+15,RACLGEAR,N,86.0,69.6,B,69.33,B,,54.8362,Neutral,74.83,,Uptrend,,,,Rising,"2 - Advancing (mid, conf 84, 29d)","2 - Advancing, trend 86 long confirmed but participation is thin - reduce size, breakouts without volume fail more often"
+16,KRISHNADEF,N,79.22,62.0,C,80.93,A,,48.5161,Neutral,86.0,,Uptrend,,,,Falling,"2 - Advancing (mid, conf 84, 34d)","2 - Advancing, trend 79 but components disagree - wait for alignment"
+17,COFORGE,Y,70.96,62.0,C,62.0,C,,74.6776,Overbought,94.92,,Uptrend,,,,Falling,"2 - Advancing (mid, conf 84, 81d)","2 - Advancing, trend 71 but components disagree - wait for alignment"
+18,CENTUM,N,86.67,62.0,C,70.8,B,,63.5635,Neutral,100.0,,Uptrend,,,,Rising,"2 - Advancing (late, conf 84, 163d)","2 - Advancing, trend 87 but components disagree - wait for alignment"
+19,BBOX,N,80.13,62.0,C,78.0,B,,58.0617,Neutral,86.0,,Uptrend,,,,Rising,"2 - Advancing (early, conf 84, 25d)","2 - Advancing, trend 80 but components disagree - wait for alignment"
+20,ROSSTECH,N,77.54,62.0,C,62.0,C,,44.8462,Neutral,84.43,,Uptrend,,,,Rising,"2 - Advancing (late, conf 84, 218d)","2 - Advancing, trend 78 but components disagree - wait for alignment"
+21,PERSISTENT,N,72.58,62.0,C,62.0,C,,62.0817,Neutral,67.52,,Uptrend,,,,Falling,"2 - Advancing (early, conf 74, 57d)","2 - Advancing, trend 73 but ADX shows no trend, this is a range - wait for alignment"
+22,PARAS,N,74.37,62.0,C,78.74,B,,48.8021,Neutral,86.0,,Uptrend,,,,Rising,"2 - Advancing (late, conf 84, 163d)","2 - Advancing, trend 74 but components disagree - wait for alignment"
+23,KSHINTL,N,86.67,62.0,C,62.0,C,,46.3257,Neutral,100.0,,Uptrend,,,,Rising,"2 - Advancing (late, conf 84, 95d)","2 - Advancing, trend 87 but components disagree - wait for alignment"
+24,AIMTRON,Y,82.13,62.0,C,61.2,C,Leads both,67.4851,Neutral,99.27,No,Uptrend,Strong Bullish,9.52,Low,Falling,"2 - Advancing (late, conf 84, 181d)","2 - Advancing, trend 82 but ADX shows no trend, this is a range - wait for alignment"
+25,TRENT,Y,77.04,62.0,C,67.87,B,,53.7336,Neutral,92.49,,Uptrend,,,,Rising,"2 - Advancing (early, conf 84, 81d)","2 - Advancing, trend 77 but components disagree - wait for alignment"
+26,YATHARTH,Y,72.72,62.0,C,71.03,B,,58.3918,Neutral,70.11,,Uptrend,,,,Falling,"2 - Advancing (late, conf 74, 130d)","2 - Advancing, trend 73 but components disagree - wait for alignment"
+27,ZOTA,Y,85.36,62.0,C,56.0,C,,54.8535,Neutral,97.19,,Uptrend,,,,Rising,"2 - Advancing (early, conf 84, 6d)","2 - Advancing, trend 85 but components disagree - wait for alignment"
+28,QPOWER,N,84.81,62.0,C,69.02,B,,60.8095,Neutral,97.6,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 168d)","2 - Advancing, trend 85 but components disagree - wait for alignment"
+29,KMEW,N,84.8,62.0,C,62.0,C,,42.2397,Oversold,95.99,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 308d)","2 - Advancing, trend 85 but components disagree - wait for alignment"
+30,KDDL,N,84.34,62.0,C,72.31,B,,63.2706,Neutral,95.02,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 136d)","2 - Advancing, trend 84 but components disagree - wait for alignment"
+31,LUMAXTECH,N,86.67,62.0,C,75.97,B,,70.0042,Overbought,100.0,,Uptrend,,,,Rising,"2 - Advancing (mid, conf 84, 86d)","2 - Advancing, trend 87 but components disagree - wait for alignment"
+32,SYRMA,N,64.85,60.08,C,62.0,C,,52.6277,Neutral,87.15,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 168d)","2 - Advancing, trend 65 but components disagree - wait for alignment"
+33,AZAD,Y,64.29,59.83,C,62.0,C,,42.4422,Neutral,84.94,,Uptrend,,,,Falling,"2 - Advancing (late, conf 84, 168d)","2 - Advancing, trend 64 but components disagree - wait for alignment"
+34,AEROFLEX,Y,65.54,59.39,C,54.57,C,,45.4638,Neutral,83.3,,Uptrend,,,,Falling,"2 - Advancing (late, conf 74, 194d)","2 - Advancing, trend 66 but components disagree - wait for alignment"
+35,ZENTEC,N,60.63,58.18,C,68.13,B,,43.5373,Neutral,78.61,,Uptrend,,,,Rising,"2 - Advancing (early, conf 84, 16d)","2 - Advancing, trend 61 but components disagree - wait for alignment"
+36,SKYGOLD,Y,62.04,57.82,C,51.1,C,,50.2864,Neutral,75.79,,Downtrend,,,,Falling,"2 - Advancing (late, conf 74, 203d)","2 - Advancing, trend 62 but components disagree - wait for alignment"
+37,YASHHV,Y,61.41,56.53,C,62.0,C,,42.0528,Oversold,55.16,,Uptrend,,,,Falling,"2 - Advancing (late, conf 64, 163d)","2 - Advancing, trend 61 but components disagree - wait for alignment"
+38,KRN,Y,60.18,52.18,C,49.44,D,,65.7676,Neutral,25.06,,Uptrend,,,,Falling,"4 - Declining (mid, conf 74, 20d)","4 - Declining, but trend score 60 does not confirm short - no directional edge"
+39,APOLLO,Y,50.66,51.7,C,49.31,D,,47.5478,Neutral,51.42,,Downtrend,,,,Falling,"2 - Advancing (late, conf 64, 142d)","2 - Advancing, but trend score 51 does not confirm long - no directional edge"
+40,TAC,Y,60.18,51.29,C,35.81,D,Lags both,54.3563,Neutral,36.28,Yes,Uptrend,Neutral,9.62,High,Rising,"4 - Declining (late, conf 74, 85d)","4 - Declining, but trend score 60 does not confirm short - no directional edge"
+41,SBCL,N,50.08,50.0,C,62.08,C,,68.7869,Neutral,26.18,,Uptrend,,,,Rising,"2 - Advancing (late, conf 40, 158d)",2 - Advancing but stage confidence only 40 - regime not established
+42,PGEL,N,35.81,50.0,C,54.39,C,,56.0728,Neutral,19.6,,Uptrend,,,,Falling,"2 - Advancing (early, conf 30, 29d)",2 - Advancing but stage confidence only 30 - regime not established
+43,VINCOFE,Y,44.95,50.0,C,50.0,C,,35.2418,Oversold,12.55,,Uptrend,,,,Falling,"3 - Topping (late, conf 40, 39d)",3 - Topping but stage confidence only 40 - regime not established
+44,RATEGAIN,Y,0.0,50.0,C,50.0,C,,26.6141,Oversold,0.0,,Downtrend,,,,Rising,"3 - Topping (late, conf 20, 39d)",3 - Topping but stage confidence only 20 - regime not established
+45,SJS,N,70.74,50.0,C,50.0,C,,61.3779,Neutral,93.31,,Uptrend,,,,Falling,"3 - Topping (late, conf 20, 48d)",3 - Topping but stage confidence only 20 - regime not established
+46,HFCL,Y,42.82,50.0,C,37.73,D,,45.6229,Neutral,14.22,,Downtrend,,,,Rising,"3 - Topping (mid, conf 40, 20d)",3 - Topping but stage confidence only 40 - regime not established
+47,EMMVEE,N,1.26,50.0,C,50.0,C,,23.7102,Oversold,2.71,,Downtrend,,,,Falling,"1 - Basing (mid, conf 20, 16d)",1 - Basing but stage confidence only 20 - regime not established
+48,DIXON,N,15.52,50.0,C,50.15,C,,47.4946,Neutral,7.53,,Uptrend,,,,Rising,"3 - Topping (early, conf 20, 11d)",3 - Topping but stage confidence only 20 - regime not established
+49,CARTRADE,N,32.71,50.0,C,45.65,D,,47.9615,Neutral,12.94,,Downtrend,,,,Falling,"3 - Topping (mid, conf 40, 16d)",3 - Topping but stage confidence only 40 - regime not established
+50,BLUESTARCO,N,67.29,50.0,C,50.0,C,,64.2658,Overbought,42.76,,Uptrend,,,,Falling,"3 - Topping (mid, conf 80, 20d)",3 - Topping - no new positions in a basing/topping stage
+51,SKIPPER,N,28.46,50.0,C,48.82,D,,35.1267,Oversold,14.36,,Uptrend,,,,Falling,"3 - Topping (late, conf 40, 39d)",3 - Topping but stage confidence only 40 - regime not established
+52,MTARTECH,N,92.79,50.0,C,50.0,C,,53.1349,Neutral,92.98,,Uptrend,,,,Falling,"3 - Topping (mid, conf 20, 39d)",3 - Topping but stage confidence only 20 - regime not established
+53,NETWEB,N,52.88,50.0,C,50.0,C,,49.8561,Neutral,27.6,,Uptrend,,,,Falling,"3 - Topping (late, conf 60, 39d)",3 - Topping - no new positions in a basing/topping stage
+54,GVT&D,N,43.58,47.11,D,50.39,C,,54.4923,Neutral,36.24,,Uptrend,,,,Falling,"4 - Declining (early, conf 50, 6d)","4 - Declining, but trend score 44 does not confirm short - no directional edge"
+55,TDPOWERSYS,N,41.95,46.38,D,39.74,D,,39.8651,Oversold,32.74,,Downtrend,,,,Falling,"3 - Topping (late, conf 80, 29d)",3 - Topping - no new positions in a basing/topping stage
+56,SGMART,N,41.73,46.28,D,42.85,D,,45.2369,Neutral,38.19,,Downtrend,,,,Falling,"2 - Advancing (late, conf 50, 167d)","2 - Advancing, but trend score 42 does not confirm long - no directional edge"
+57,AXISCADES,N,41.1,45.99,D,41.95,D,,36.683,Oversold,34.25,,Downtrend,,,,Rising,"3 - Topping (mid, conf 80, 16d)",3 - Topping - no new positions in a basing/topping stage
+58,NUVAMA,N,37.54,44.39,D,52.1,C,,55.1446,Neutral,51.87,,Uptrend,,,,Falling,"2 - Advancing (late, conf 50, 154d)","2 - Advancing, but trend score 38 does not confirm long - no directional edge"
+59,GRSE,N,45.01,44.35,D,55.41,C,,47.8465,Neutral,10.73,,Uptrend,,,,Falling,"4 - Declining (mid, conf 84, 52d)","4 - Declining, but trend score 45 does not confirm short - no directional edge"
+60,MANORAMA,N,37.09,44.19,D,33.81,E,,29.27,Oversold,24.94,,Downtrend,,,,Falling,"3 - Topping (early, conf 60, 1d)",3 - Topping - no new positions in a basing/topping stage
+61,ELECON,N,41.85,42.93,D,49.58,D,,42.3375,Neutral,3.97,,Uptrend,,,,Rising,"4 - Declining (early, conf 84, 16d)","4 - Declining, but trend score 42 does not confirm short - no directional edge"
+62,STLTECH,N,34.21,42.89,D,30.82,E,,41.8394,Neutral,47.74,,Downtrend,,,,Falling,"3 - Topping (mid, conf 80, 20d)",3 - Topping - no new positions in a basing/topping stage
+63,AURIONPRO,N,40.91,42.51,D,43.81,D,,40.139,Neutral,1.96,,Downtrend,,,,Rising,"4 - Declining (late, conf 84, 346d)","4 - Declining, but trend score 41 does not confirm short - no directional edge"
+64,APARINDS,N,32.88,42.3,D,50.0,C,,56.7879,Neutral,41.89,,Uptrend,,,,Falling,"3 - Topping (mid, conf 80, 29d)",3 - Topping - no new positions in a basing/topping stage
+65,BLACKBUCK,N,37.18,41.83,D,38.0,D,,62.602,Overbought,37.96,,Downtrend,,,,Rising,"4 - Declining (mid, conf 74, 29d)","4 - Declining, trend 37 but components disagree - wait for alignment"
+66,THYROCARE,N,25.52,38.98,D,50.0,C,,61.439,Neutral,26.11,,Uptrend,,,,Falling,"3 - Topping (late, conf 60, 48d)",3 - Topping - no new positions in a basing/topping stage
+67,TECHNOE,N,31.85,38.43,D,48.12,D,,49.3665,Neutral,11.1,,Uptrend,,,,Falling,"4 - Declining (late, conf 84, 140d)","4 - Declining, trend 32 but components disagree - wait for alignment"
+68,BORORENEW,N,11.47,38.0,D,40.41,D,,35.5385,Neutral,0.0,,Uptrend,,,,Falling,"4 - Declining (mid, conf 84, 29d)","4 - Declining, trend 11 but ADX shows no trend, this is a range - wait for alignment"
+69,SHILCTECH,N,26.67,38.0,D,38.0,D,,42.5725,Neutral,0.0,,Downtrend,,,,Falling,"4 - Declining (mid, conf 84, 29d)","4 - Declining, trend 27 but components disagree - wait for alignment"
+70,CGPOWER,N,30.23,38.0,D,44.0,D,,47.5703,Neutral,4.08,,Downtrend,,,,Falling,"4 - Declining (early, conf 84, 6d)","4 - Declining, trend 30 but components disagree - wait for alignment"
+71,ATLANTAELE,N,25.44,38.0,D,38.0,D,,43.1576,Neutral,25.94,,Downtrend,,,,Falling,"4 - Declining (mid, conf 74, 16d)","4 - Declining, trend 25 but components disagree - wait for alignment"
+72,HBLENGINE,N,19.89,38.0,D,40.4,D,,46.117,Neutral,14.05,,Downtrend,,,,Falling,"4 - Declining (early, conf 84, 11d)","4 - Declining, trend 20 but components disagree - wait for alignment"
+73,ZAGGLE,N,14.77,38.0,D,48.46,D,,42.4693,Neutral,2.08,,Uptrend,,,,Rising,"4 - Declining (late, conf 84, 246d)","4 - Declining, trend 15 but components disagree - wait for alignment"
+74,NLCINDIA,N,13.36,38.0,D,38.0,D,,48.1988,Neutral,0.06,,Downtrend,,,,Falling,"4 - Declining (mid, conf 84, 39d)","4 - Declining, trend 13 but components disagree - wait for alignment"
+75,KPIGREEN,Y,25.66,38.0,D,40.83,D,,33.942,Neutral,0.0,,Uptrend,,,,Falling,"4 - Declining (late, conf 84, 140d)","4 - Declining, trend 26 but components disagree - wait for alignment"
+76,MUTHOOTFIN,N,11.34,38.0,D,38.0,D,,42.8558,Neutral,4.62,,Downtrend,,,,Falling,"4 - Declining (late, conf 84, 125d)","4 - Declining, trend 11 but ADX shows no trend, this is a range - wait for alignment"
+77,JSLL,Y,24.44,38.0,D,38.0,D,,37.0503,Neutral,0.0,,Downtrend,,,,Rising,"4 - Declining (late, conf 84, 180d)","4 - Declining, trend 24 but components disagree - wait for alignment"
+78,IKS,N,13.38,38.0,D,50.0,C,,35.9919,Oversold,2.55,,Downtrend,,,,Rising,"4 - Declining (early, conf 84, 1d)","4 - Declining, trend 13 but ADX shows no trend, this is a range - wait for alignment"
+79,KAYNES,Y,5.89,38.0,D,38.0,D,,31.0886,Oversold,0.0,,Downtrend,,,,Falling,"4 - Declining (mid, conf 84, 52d)","4 - Declining, trend 6 but ADX shows no trend, this is a range - wait for alignment"
+80,LLOYDSME,N,25.4,38.0,D,44.0,D,,35.9672,Oversold,3.33,,Downtrend,,,,Rising,"4 - Declining (early, conf 84, 6d)","4 - Declining, trend 25 but components disagree - wait for alignment"
+81,VMM,N,12.87,38.0,D,29.11,E,,46.4635,Neutral,14.0,,Downtrend,,,,Rising,"4 - Declining (late, conf 84, 213d)","4 - Declining, trend 13 but ADX shows no trend, this is a range - wait for alignment"
+82,POLYCAB,Y,13.79,38.0,D,40.4,D,,42.5457,Neutral,2.79,,Downtrend,,,,Rising,"4 - Declining (early, conf 84, 11d)","4 - Declining, trend 14 but ADX shows no trend, this is a range - wait for alignment"
+83,TARIL,N,14.4,38.0,D,38.0,D,,33.3824,Oversold,2.28,,Downtrend,,,,Falling,"4 - Declining (mid, conf 84, 16d)","4 - Declining, trend 14 but components disagree - wait for alignment"
+84,V2RETAIL,Y,13.33,38.0,D,22.07,E,,30.289,Oversold,0.0,,Downtrend,,,,Falling,"4 - Declining (mid, conf 84, 43d)","4 - Declining, trend 13 but components disagree - wait for alignment"
+85,VMARCIND,N,1.54,30.0,E,25.93,E,Lags both,39.9411,Neutral,4.39,Yes,Downtrend,Bearish,-3.92,Very High,Rising,"4 - Declining (late, conf 84, 104d)","4 - Declining, trend 2 short but momentum diverging - trend tiring, tighten stop"
+86,RRKABEL,N,1.52,24.78,E,50.0,C,,34.9198,Neutral,0.0,,Downtrend,,,,Falling,"4 - Declining (early, conf 84, 1d)","4 - Declining, trend 2 short confirmed but participation is thin - reduce size, breakouts without volume fail more often"
+87,AVL,N,1.01,24.55,E,50.0,C,,39.8161,Neutral,2.17,,Downtrend,,,,Falling,"4 - Declining (early, conf 84, 1d)","4 - Declining, trend 1 short confirmed but participation is thin - reduce size, breakouts without volume fail more often"
+88,IMFA,N,0.0,24.1,E,28.0,E,,31.2081,Neutral,0.0,,Downtrend,,,,Falling,"4 - Declining (mid, conf 84, 34d)","4 - Declining, trend 0 short confirmed but participation is thin - reduce size, breakouts without volume fail more often"
